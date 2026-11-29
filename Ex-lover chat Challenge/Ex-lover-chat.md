@@ -18,9 +18,7 @@ You know her all too well --- she would never send an innocent photo
 just to reminisce about the past. There is definitely a message hidden
 beneath this image. Find it.
 
-```{=html}
-<!-- Image: Challenge description -->
-```
+
 ![Ex-lover chat challenge
 description](images/01-challenge-description.png)
 
